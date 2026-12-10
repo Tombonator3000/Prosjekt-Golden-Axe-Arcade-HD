@@ -1,0 +1,29 @@
+# Lokale spillfiler, uttrekk, HD-pakker og referanser (skal aldri i offentlig Git)
+roms/
+dump/
+hdpack/
+assets_local/
+references_local/
+third_party/
+
+# Bygg og Python-miljo
+build/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.o
+*.so
+*.dll
+*.exe
+
+# Arkiver, ROM-bilder og lagring
+*.zip
+*.7z
+*.rar
+*.bin
+*.rom
+*.smd
+*.sav
+*.state
+*.nv
